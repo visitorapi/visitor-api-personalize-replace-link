@@ -1,0 +1,5 @@
+homepage: "https://www.visitorapi.com"
+documentation: "https://github.com/visitorapi/visitor-api-personalize-replace-link#readme"
+versions:
+  - sha: e9a95283cd385f0ce59fcd0fbd76c65c6da29d96
+    changeNotes: Initial release.
